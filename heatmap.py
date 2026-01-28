@@ -4,9 +4,9 @@ import matplotlib.pyplot as plt
 import matplotlib.font_manager as fm
 
 # Input
-EXCEL_PATH = r"C:\Users\YourName\Desktop\CUR.xlsx"
+EXCEL_PATH = r""
 #Output
-OUT_PNG = "heatmap.png"  
+OUT_PNG = ""  
 
 def read_first_sheet(path: str):
     xls = pd.ExcelFile(path)
@@ -71,4 +71,5 @@ def main():
     print("Font used:", chosen_font)
 
 if __name__ == "__main__":
+
     main()
